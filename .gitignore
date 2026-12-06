@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+# 密钥与隐私（永不入库）
+api/*key*
+*.key
+.env
+secrets/
+# 大文件与运行态
+models/
+state/
+*.wav
+*.mp3
+logs/
+.DS_Store
