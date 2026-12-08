@@ -11,9 +11,12 @@ api/*key*
 .env
 secrets/
 # 大文件与运行态
-models/
+/models/
 state/
 *.wav
 *.mp3
 logs/
 .DS_Store
+# 本地个人配置与教学实验
+configs/persona.md
+playground/

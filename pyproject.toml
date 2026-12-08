@@ -1,10 +1,14 @@
 [project]
 name = "xuanos"
-version = "0.0.1"
+version = "0.1.0"
 description = "Agent operating system for edge embodied companions"
-requires-python = ">=3.10"
-license = {text = "Apache-2.0"}
+requires-python = ">=3.9"  # 兼容区间 [3.9, ∞)：下界 3.9，上不封顶（禁用已废弃 API）；见仓库 AGENTS.md
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["xuanos*"]

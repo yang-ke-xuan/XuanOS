@@ -1,5 +1,7 @@
 # XuanOS
 
+**XuanOS — an open-source agentic OS for resident agents on the edge.**
+
 **面向边缘具身智能体的操作系统** —— 小瑄的神经系统。
 
 > 8GB 统一内存上，一个以主模型为调度核心的智能体内核：
@@ -34,7 +36,17 @@
 
 ## 状态
 
-v0.0 — 内核骨架（`core/loop.py` 可运行：`python -m xuanos.core.loop`）。
+v0.1 — 行走骨架：事件溯源内核（WAL journal + 纯函数 fold + 单写者 loop），
+Event 深度不可变，日志严格解码并在损坏时 fail-stop。
+
+验收（Python ≥ 3.9）：
+
+```bash
+python3 -W error::DeprecationWarning -m unittest discover -s tests -t .
+```
+
+当前 9 项测试；已在 Python 3.9.6、3.12.16、3.15.2 通过。
+契约与裁决记录见 `docs/kernel.md` 末节。
 
 ## 硬件基线
 
@@ -43,4 +55,6 @@ Jetson Orin Nano 8GB · JetPack 7.x · MAXN_SUPER
 
 ## License
 
-Apache-2.0（声音资产与"小瑄/XuanOS"名称保留）
+- 代码：[Apache-2.0](LICENSE)
+- 文档与设计：[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- 声音资产以及“小瑄 / XuanOS”名称与标识不随上述许可证授权。
